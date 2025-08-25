@@ -1,0 +1,25 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "John Doe",
+            "email": "John@example.com",
+            "age": 28,
+            "role": "developer"
+        },
+        {
+            "id": 2,
+            "name": "Jane Smith",
+            "email": "jane@example.com",
+            "age": 32,
+            "role": "designer"
+        },
+        {
+            "id": 3,
+            "name": "Mike Johnson",
+            "email": "mike@example.com",
+            "age": 35,
+            "role": "manager"
+        }
+    ]
+}

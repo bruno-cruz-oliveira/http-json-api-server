@@ -1,0 +1,20 @@
+{
+    "posts": [
+        {
+            "id": 1,
+            "title": "Getting Started with Node.js",
+            "author": "John Doe",
+            "content": "Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine",
+            "data": "2023-04-10",
+            "tags": ["nodejs", "javascript", "tutorial"]
+        },
+        {
+            "id": 2,
+            "title": "Working with JSON in JavaScript",
+            "author": "Jane Smith",
+            "content": "JSON (JavaScript Object Notation) is a lightweight data interchange format",
+            "data": "developer",
+            "tags": ["json"]
+        }
+    ]
+}
